@@ -19,6 +19,15 @@ const PRODUCTS = [
   { id: 10, name: "T-shirt Goat Sn chevreau ", price: 7000, oldPrice: null, desc: "T-shirt au design épuré mettant en scène un chevreau perché sur des pierres, avec le lettrage Goat SN au style gothique. Disponible en blanc cassé, noir et rose. Un chevreau devant, deux au dos.", cat: ["homme", "femme", "tshirt"], tags: ["nouveau"], img: "images/image14.jpg" },
   { id: 11, name: "Crop Top Goat Sn Chevreau", price: 7000, oldPrice: null, desc: "Version crop top féminin du design chevreau sur pierres, décliné en blanc, noir et rose. Coupe courte et moderne, logo gothique Goat SN.", cat: ["femme"], tags: [], img: "images/image13.jpg" },
   { id: 12, name: "T-shirt Greatest Of All Time – Senegal 2025", price: 7000, oldPrice:8000, desc: "Édition spéciale avec la mention Greatest Of All Time et le logo doré GOAT SN Senegal 2025. Petit logo assorti dans le dos. Disponible en noir et blanc.", cat: ["homme"], tags: ["promo"], img: "images/image11.jpg" },
+  { id: 13, name: "Pull Rose Pureté", price: 8000, oldPrice: null, desc: "Pull blanc avec un chevreau rose et noir. Un style doux et lumineux qui attire l’œil sans en faire trop.", cat: ["femme", "pull"], tags: ["nouveau"], img: "images/image17.jpg" },
+  { id: 14, name: "Pull Azur", price: 8000, oldPrice: null, desc: "Pull blanc avec un chevreau et une signature bleus. Frais et net, facile à porter avec un jean.", cat: ["homme", "femme", "pull"], tags: ["nouveau"], img: "images/image18.jpg" },
+  { id: 15, name: "Pull Émeraude", price: 8000, oldPrice: null, desc: "Pull blanc avec des motifs verts. Une touche de couleur affirmée pour sortir du lot.", cat: ["homme", "femme", "pull"], tags: ["nouveau"], img: "images/image19.jpg" },
+  { id: 16, name: "Pull Terre", price: 8000, oldPrice: null, desc: "Pull gris chiné avec un chevreau brun et beige. Sobre et élégant, pour tous les jours.", cat: ["homme", "femme", "pull"], tags: ["nouveau"], img: "images/image20.jpg" },
+  { id: 17, name: "Pull Rose Urbain", price: 8000, oldPrice: null, desc: "Pull gris chiné avec des motifs roses. Un mélange de douceur et de streetwear.", cat: ["femme", "pull"], tags: ["nouveau"], img: "images/image21.jpg" },
+  { id: 18, name: "Pull Rose Nuit", price: 8000, oldPrice: null, desc: "Pull noir avec des motifs roses. Un contraste fort qui fait ressortir le logo.", cat: ["femme", "pull"], tags: ["nouveau"], img: "images/image22.jpg" },
+  { id: 19, name: "Pull Bleu Nuit", price: 8000, oldPrice: null, desc: "Pull noir avec des motifs bleus. Un look profond et moderne, idéal pour le soir.", cat: ["homme", "femme", "pull"], tags: ["nouveau"], img: "images/image23.jpg" },
+  { id: 20, name: "Pull Sahel", price: 8000, oldPrice: null, desc: "Pull crème avec un chevreau brun. Des tons chauds et naturels, très chic.", cat: ["homme", "femme", "pull"], tags: ["nouveau"], img: "images/image24.jpg" },
+  { id: 21, name: "Top Signature Rose", price: 8000, oldPrice: null, desc: "Haut femme noir à manches longues, coupe ajustée et froncée, avec le chevreau rose sur la poitrine.", cat: ["femme"], tags: ["nouveau"], img: "images/image26.jpg" },
 ];
 
 /* -------- Utils -------- */
